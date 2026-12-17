@@ -69,6 +69,8 @@ select,input[type=number]{font:inherit;padding:6px 8px;border:1px solid var(--bd
 <div class="row"><button class="p" id="fixOk">সোজা করুন</button><button id="fixRst">কোণা রিসেট</button><button id="fixCancel">বাতিল</button></div></div></div>
 <div id="printArea"><img id="printImg" alt=""></div>
 <script src="vendor/jspdf.umd.min.js"></script>
+<script src="vendor/peerjs.min.js"></script>
+<script src="vendor/qrcode.min.js"></script>
 <script>
 let A4W=210,A4H=297,GAP=10;const TOP=20;let MODE='pair',SETS=1,FILLN=0,LAY='v';
 const names=['ছবি ১ (সামনের পাশ)','ছবি ২ (পেছনের পাশ)'];
@@ -623,5 +625,6 @@ loadSet();sync();applySettings();
 try{if(localStorage.getItem('idcard-lang')==='en')setLang('en')}catch(e){}
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
+<script src="intake.js"></script>
 </body>
 </html>
